@@ -1,0 +1,50 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# Xcode build products
+# =========================
+build/
+DerivedData/
+
+# =========================
+# Xcode user-specific files
+# =========================
+*.xcuserstate
+xcuserdata/
+
+# =========================
+# Swift Package Manager
+# =========================
+.build/
+Packages/
+
+# =========================
+# CocoaPods
+# =========================
+Pods/
+
+# =========================
+# Carthage
+# =========================
+Carthage/Build/
+
+# =========================
+# Code coverage
+# =========================
+*.profdata
+
+# =========================
+# Local assets / experiments
+# =========================
+
+# Images
+*.png
+*.jpg
+*.jpeg
+
+# 3D assets
+*.dae
+*.scn
