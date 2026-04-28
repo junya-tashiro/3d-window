@@ -53,11 +53,6 @@ If you want to run the project with your own assets:
 
 Camera access permission is required for face tracking.
 
-
-## Technical Article (Japanese)
-
-A detailed technical explanation of this project is available [here](https://note.com/j_t0310/n/n6242a2345207).
-
 ## License
 
 This project is released under the MIT License.  
